@@ -1,6 +1,6 @@
 # UrbanNa 
 
-![CI](https://github.com/darrock7/UrbanNa/actions/workflows/flutter.yml/badge.svg)
+[![CI](https://github.com/darrock712/UrbanNa/actions/workflows/flutter_ci.yml/badge.svg)](https://github.com/darrock712/UrbanNa/actions/workflows/flutter_ci.yml)
 
 ## Our Goal 🎯
 

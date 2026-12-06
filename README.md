@@ -6,6 +6,8 @@
 
 UrbanNa aims to simplify and accelerate the process of reporting and resolving urban infrastructure issues by creating a centralized platform where citizens can easily document problems while providing officials with the data needed to make informed decisions about resource allocation. Specifically, the system helps users identify and report issues like potholes, broken streetlights, fallen trees, and other urban infrastructure problems, track the status of their reports, and visualize problem patterns across their community.
 
+> **Follow-up analysis:** [Seattle 311 Insights](https://darrock712.github.io/seattle-311-insights/#urbanna) tests this design against a year of Seattle's real service requests (~325,000). Street and infrastructure problems turned out to be about 11% of what residents report, which leads to concrete recommendations for UrbanNa's categories and status tracking.
+
 ## Team 👥
 
 UrbanNa was built by a team of six at the University of Washington in Spring 2025 (April to June 2025).
